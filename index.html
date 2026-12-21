@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karty pracy</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="practice.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><svg viewBox="0 0 42 42" width="38" aria-hidden="true">
+      <rect width="42" height="42" rx="12" fill="#184e44"/><circle cx="27" cy="12" r="5" fill="#ffca57"/>
+      <path d="M5 31 16 11 23 24 28 18 37 31Z" fill="#fff"/><path d="M11 31 16 22 21 31" fill="#90bead"/>
+    </svg><span data-i="brand"></span></div>
+    <select id="lang" aria-label="Język / Language"><option value="pl">Polski</option><option value="en">English</option></select>
+  </header>
+  <main>
+    <aside>
+      <h1 data-i="setup"></h1>
+      <label for="type" data-i="type"></label>
+      <select id="type">
+        <option value="all" data-i="all"></option><option value="math" data-i="math"></option>
+        <option value="logic" data-i="logic"></option><option value="pen" data-i="pen"></option>
+      </select>
+      <div id="numeric">
+        <label for="range" data-i="range"></label>
+        <select id="range"><option>10</option><option selected>20</option><option>50</option><option>100</option></select>
+        <label for="seed" data-i="seed"></label>
+        <div class="row"><input id="seed" type="number" value="12" min="1" max="9999" required>
+        <button id="next" data-i="next"></button></div>
+        <label class="check"><input id="answers" type="checkbox"><span data-i="answers"></span></label>
+      </div>
+      <div id="writing">
+        <label for="words" data-i="words"></label>
+        <textarea id="words" rows="2" maxlength="160" spellcheck="false"></textarea>
+        <small data-i="hint"></small>
+      </div>
+      <label class="check"><input id="mono" type="checkbox"><span data-i="mono"></span></label>
+      <p role="alert" id="warning" hidden></p>
+      <button id="print" disabled><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6z"/></svg><span data-i="print"></span></button>
+      <small data-i="tip"></small>
+      <a href="CREDITS.md" data-i="credits"></a>
+    </aside>
+    <section>
+      <div class="status"><strong data-i="preview"></strong><span id="count" aria-live="polite"></span></div>
+      <div id="pages"></div>
+    </section>
+  </main>
+</body>
+</html>
