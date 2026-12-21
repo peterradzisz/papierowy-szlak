@@ -1,4 +1,57 @@
-# Karty pracy
+# Papierowy Szlak
+
+**Jak znaleźć ćwiczenie dla dziecka w wieku 4–10 lat?** Wybierz wiek, kategorię i temat. Wiek podpowiada, od czego zacząć. Poziom możesz zmienić osobno dla każdej kategorii.
+
+**[Pobierz interaktywną makietę katalogu](https://github.com/peterradzisz/papierowy-szlak/raw/refs/heads/main/docs/katalog.html)** · [Zobacz wszystkie 42 tematy](docs/wybor-cwiczen-4-10.md#katalog-pilotażowy) · [Przejdź do generatora A4](#generator-kart-a4)
+
+Otwórz pobrany plik `katalog.html` w przeglądarce. Działa offline. W makiecie każdy temat ma jedno zadanie z odpowiedziami do wyboru. Poniżej możesz wypróbować trzy przykłady bez pobierania pliku.
+
+<details>
+<summary><strong>5 lat · Czytanie · Dziecko już czyta samodzielnie</strong></summary>
+
+Wybierz **5 → Czytanie → Czyta samodzielnie**. Pojawi się temat „Kolejność wydarzeń”.
+
+„Iga zjadła jabłko. Potem pobiegła do parku. Tam spotkała Olka”. Co zrobiła tuż przed spotkaniem?
+
+<details>
+<summary>Sprawdź odpowiedź</summary>
+
+Pobiegła do parku. Przełącz teraz kategorię na **Matematyka**. Nadal zobaczysz „Razem do dziesięciu”.
+
+</details>
+</details>
+
+<details>
+<summary><strong>8 lat · Codzienność · Reszta w sklepie</strong></summary>
+
+Wybierz **8 → Codzienność → Reszta w sklepie**. Płacisz 20 zł za zakupy warte 13 zł. Ile reszty otrzymasz?
+
+<details>
+<summary>Sprawdź odpowiedź</summary>
+
+7 zł. Sprawdźcie razem, czy 13 zł i 7 zł daje 20 zł.
+
+</details>
+</details>
+
+<details>
+<summary><strong>10 lat · Matematyka · Budżet wycieczki</strong></summary>
+
+Wybierz **10 → Matematyka → Budżet wycieczki**. Kupujesz dwa bilety po 24 zł i dwa po 16 zł. Ile zostanie ze 100 zł?
+
+<details>
+<summary>Sprawdź odpowiedź</summary>
+
+Bilety kosztują 48 zł + 32 zł = 80 zł. Zostanie 20 zł.
+
+</details>
+</details>
+
+[![Podgląd katalogu. Kliknij, aby pobrać makietę HTML.](docs/katalog.png)](https://github.com/peterradzisz/papierowy-szlak/raw/refs/heads/main/docs/katalog.html)
+
+## Generator kart A4
+
+[Pobierz projekt ZIP](https://github.com/peterradzisz/papierowy-szlak/archive/refs/heads/main.zip). Katalog jest propozycją nawigacji. Do drukowania służy osobny generator w pliku `index.html`.
 
 Bezpłatny generator kart A4 do nauki liczenia i pisania po polsku lub angielsku. Działa lokalnie, bez konta i połączenia z internetem.
 
